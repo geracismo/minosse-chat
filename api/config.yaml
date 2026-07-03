@@ -1,0 +1,19 @@
+# Minos Chat Backend Settings
+
+llm:
+  model_name: "gpt-4o-mini"
+  temperature: 0.7
+
+compaction:
+  # The number of messages to keep in history before compaction runs
+  threshold: 20
+  # The number of recent messages to keep intact (not summarized)
+  keep_recent: 8
+
+game:
+  starting_score: 50
+  max_consecutive_messages: 2  # Threshold of subsequent messages from same agent
+
+logging:
+  debug: true
+

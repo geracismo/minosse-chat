@@ -1,0 +1,4 @@
+streamlit>=1.30.0
+websockets>=11.0
+requests
+websocket-client>=1.6.0
